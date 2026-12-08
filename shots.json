@@ -1,0 +1,86 @@
+{
+ "duration_s": 66.891,
+ "flash": [
+  123,
+  127
+ ],
+ "fps": 30,
+ "note": "1 hook silent glide to island runway golden, 2 Toronto boarding, 3 wrong part hangar pipes, 4 pipes crack leak Atlantic, 5 strange oil gauges, 6 imbalance cross-feed tanks, 7 luckily Azores unluckily empty, 8 right engine stops left silent, 9 glider 65nm from land, 10 bicycle downhill analogy, 11 RAT windmill masks, 12 circle S-turns Lajes, 13 touchdown bounce tyres sparks, 14 all 306 survived golden, 15 computers warn Azores Glider takeoff",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 123
+  },
+  {
+   "id": 2,
+   "a": 123,
+   "b": 321
+  },
+  {
+   "id": 3,
+   "a": 321,
+   "b": 431
+  },
+  {
+   "id": 4,
+   "a": 431,
+   "b": 552
+  },
+  {
+   "id": 5,
+   "a": 552,
+   "b": 704
+  },
+  {
+   "id": 6,
+   "a": 704,
+   "b": 863
+  },
+  {
+   "id": 7,
+   "a": 863,
+   "b": 1010
+  },
+  {
+   "id": 8,
+   "a": 1010,
+   "b": 1139
+  },
+  {
+   "id": 9,
+   "a": 1139,
+   "b": 1257
+  },
+  {
+   "id": 10,
+   "a": 1257,
+   "b": 1396
+  },
+  {
+   "id": 11,
+   "a": 1396,
+   "b": 1509
+  },
+  {
+   "id": 12,
+   "a": 1509,
+   "b": 1611
+  },
+  {
+   "id": 13,
+   "a": 1611,
+   "b": 1731
+  },
+  {
+   "id": 14,
+   "a": 1731,
+   "b": 1841
+  },
+  {
+   "id": 15,
+   "a": 1841,
+   "b": 2007
+  }
+ ]
+}

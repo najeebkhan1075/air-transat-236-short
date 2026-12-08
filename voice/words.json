@@ -1,0 +1,1117 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.075
+ },
+ {
+  "word": "jet",
+  "start": 0.115,
+  "end": 0.266
+ },
+ {
+  "word": "ran",
+  "start": 0.306,
+  "end": 0.457
+ },
+ {
+  "word": "out",
+  "start": 0.497,
+  "end": 0.648
+ },
+ {
+  "word": "of",
+  "start": 0.688,
+  "end": 0.802
+ },
+ {
+  "word": "fuel",
+  "start": 0.842,
+  "end": 1.03
+ },
+ {
+  "word": "over",
+  "start": 1.07,
+  "end": 1.259
+ },
+ {
+  "word": "the",
+  "start": 1.299,
+  "end": 1.45
+ },
+ {
+  "word": "dark",
+  "start": 1.49,
+  "end": 1.679
+ },
+ {
+  "word": "Atlantic,",
+  "start": 1.719,
+  "end": 2.096
+ },
+ {
+  "word": "glided",
+  "start": 2.136,
+  "end": 2.4
+ },
+ {
+  "word": "seventy-five",
+  "start": 2.44,
+  "end": 2.931
+ },
+ {
+  "word": "miles,",
+  "start": 2.971,
+  "end": 3.235
+ },
+ {
+  "word": "and",
+  "start": 3.275,
+  "end": 3.426
+ },
+ {
+  "word": "everyone",
+  "start": 3.466,
+  "end": 3.805
+ },
+ {
+  "word": "lived.",
+  "start": 3.845,
+  "end": 4.11
+ },
+ {
+  "word": "On",
+  "start": 4.11,
+  "end": 4.221
+ },
+ {
+  "word": "the",
+  "start": 4.261,
+  "end": 4.409
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 4.449,
+  "end": 4.967
+ },
+ {
+  "word": "of",
+  "start": 5.007,
+  "end": 5.119
+ },
+ {
+  "word": "August,",
+  "start": 5.159,
+  "end": 5.455
+ },
+ {
+  "word": "two",
+  "start": 5.495,
+  "end": 5.643
+ },
+ {
+  "word": "thousand",
+  "start": 5.683,
+  "end": 6.016
+ },
+ {
+  "word": "and",
+  "start": 6.056,
+  "end": 6.205
+ },
+ {
+  "word": "one,",
+  "start": 6.245,
+  "end": 6.43
+ },
+ {
+  "word": "Air",
+  "start": 6.47,
+  "end": 6.618
+ },
+ {
+  "word": "Transat",
+  "start": 6.658,
+  "end": 6.954
+ },
+ {
+  "word": "Flight",
+  "start": 6.994,
+  "end": 7.254
+ },
+ {
+  "word": "two-three-six",
+  "start": 7.294,
+  "end": 7.812
+ },
+ {
+  "word": "left",
+  "start": 7.852,
+  "end": 8.038
+ },
+ {
+  "word": "Toronto",
+  "start": 8.078,
+  "end": 8.374
+ },
+ {
+  "word": "for",
+  "start": 8.414,
+  "end": 8.562
+ },
+ {
+  "word": "Lisbon",
+  "start": 8.602,
+  "end": 8.861
+ },
+ {
+  "word": "with",
+  "start": 8.901,
+  "end": 9.087
+ },
+ {
+  "word": "three",
+  "start": 9.127,
+  "end": 9.349
+ },
+ {
+  "word": "hundred",
+  "start": 9.389,
+  "end": 9.685
+ },
+ {
+  "word": "and",
+  "start": 9.725,
+  "end": 9.873
+ },
+ {
+  "word": "six",
+  "start": 9.913,
+  "end": 10.062
+ },
+ {
+  "word": "people",
+  "start": 10.102,
+  "end": 10.361
+ },
+ {
+  "word": "aboard.",
+  "start": 10.401,
+  "end": 10.697
+ },
+ {
+  "word": "Days",
+  "start": 10.697,
+  "end": 10.902
+ },
+ {
+  "word": "earlier,",
+  "start": 10.942,
+  "end": 11.311
+ },
+ {
+  "word": "a",
+  "start": 11.351,
+  "end": 11.433
+ },
+ {
+  "word": "wrong",
+  "start": 11.473,
+  "end": 11.719
+ },
+ {
+  "word": "hydraulic",
+  "start": 11.759,
+  "end": 12.169
+ },
+ {
+  "word": "part",
+  "start": 12.209,
+  "end": 12.414
+ },
+ {
+  "word": "was",
+  "start": 12.454,
+  "end": 12.618
+ },
+ {
+  "word": "fitted",
+  "start": 12.658,
+  "end": 12.946
+ },
+ {
+  "word": "millimetres",
+  "start": 12.986,
+  "end": 13.478
+ },
+ {
+  "word": "from",
+  "start": 13.518,
+  "end": 13.723
+ },
+ {
+  "word": "a",
+  "start": 13.763,
+  "end": 13.845
+ },
+ {
+  "word": "fuel",
+  "start": 13.885,
+  "end": 14.09
+ },
+ {
+  "word": "line.",
+  "start": 14.13,
+  "end": 14.376
+ },
+ {
+  "word": "The",
+  "start": 14.376,
+  "end": 14.53
+ },
+ {
+  "word": "pipes",
+  "start": 14.57,
+  "end": 14.801
+ },
+ {
+  "word": "rubbed",
+  "start": 14.841,
+  "end": 15.111
+ },
+ {
+  "word": "for",
+  "start": 15.151,
+  "end": 15.305
+ },
+ {
+  "word": "hours,",
+  "start": 15.345,
+  "end": 15.615
+ },
+ {
+  "word": "until",
+  "start": 15.655,
+  "end": 15.886
+ },
+ {
+  "word": "the",
+  "start": 15.926,
+  "end": 16.08
+ },
+ {
+  "word": "fuel",
+  "start": 16.12,
+  "end": 16.313
+ },
+ {
+  "word": "line",
+  "start": 16.353,
+  "end": 16.546
+ },
+ {
+  "word": "cracked,",
+  "start": 16.586,
+  "end": 16.933
+ },
+ {
+  "word": "leaking",
+  "start": 16.973,
+  "end": 17.281
+ },
+ {
+  "word": "thirteen",
+  "start": 17.321,
+  "end": 17.668
+ },
+ {
+  "word": "tonnes",
+  "start": 17.708,
+  "end": 17.978
+ },
+ {
+  "word": "an",
+  "start": 18.018,
+  "end": 18.133
+ },
+ {
+  "word": "hour.",
+  "start": 18.173,
+  "end": 18.404
+ },
+ {
+  "word": "Strange",
+  "start": 18.404,
+  "end": 18.833
+ },
+ {
+  "word": "oil",
+  "start": 18.873,
+  "end": 19.087
+ },
+ {
+  "word": "readings",
+  "start": 19.127,
+  "end": 19.609
+ },
+ {
+  "word": "came",
+  "start": 19.649,
+  "end": 19.917
+ },
+ {
+  "word": "first.",
+  "start": 19.957,
+  "end": 20.332
+ },
+ {
+  "word": "Suspecting",
+  "start": 20.332,
+  "end": 20.894
+ },
+ {
+  "word": "faulty",
+  "start": 20.934,
+  "end": 21.291
+ },
+ {
+  "word": "sensors,",
+  "start": 21.331,
+  "end": 21.791
+ },
+ {
+  "word": "the",
+  "start": 21.831,
+  "end": 22.035
+ },
+ {
+  "word": "crew",
+  "start": 22.075,
+  "end": 22.331
+ },
+ {
+  "word": "watched",
+  "start": 22.371,
+  "end": 22.779
+ },
+ {
+  "word": "and",
+  "start": 22.819,
+  "end": 23.023
+ },
+ {
+  "word": "waited.",
+  "start": 23.063,
+  "end": 23.472
+ },
+ {
+  "word": "Then",
+  "start": 23.472,
+  "end": 23.725
+ },
+ {
+  "word": "came",
+  "start": 23.765,
+  "end": 24.018
+ },
+ {
+  "word": "a",
+  "start": 24.058,
+  "end": 24.159
+ },
+ {
+  "word": "fuel-imbalance",
+  "start": 24.199,
+  "end": 24.958
+ },
+ {
+  "word": "warning.",
+  "start": 24.998,
+  "end": 25.454
+ },
+ {
+  "word": "From",
+  "start": 25.454,
+  "end": 25.644
+ },
+ {
+  "word": "memory,",
+  "start": 25.684,
+  "end": 25.988
+ },
+ {
+  "word": "they",
+  "start": 26.028,
+  "end": 26.218
+ },
+ {
+  "word": "opened",
+  "start": 26.258,
+  "end": 26.524
+ },
+ {
+  "word": "the",
+  "start": 26.564,
+  "end": 26.716
+ },
+ {
+  "word": "cross-feed,",
+  "start": 26.756,
+  "end": 27.212
+ },
+ {
+  "word": "feeding",
+  "start": 27.252,
+  "end": 27.556
+ },
+ {
+  "word": "fuel",
+  "start": 27.596,
+  "end": 27.786
+ },
+ {
+  "word": "straight",
+  "start": 27.826,
+  "end": 28.168
+ },
+ {
+  "word": "to",
+  "start": 28.208,
+  "end": 28.322
+ },
+ {
+  "word": "the",
+  "start": 28.362,
+  "end": 28.514
+ },
+ {
+  "word": "leak.",
+  "start": 28.554,
+  "end": 28.782
+ },
+ {
+  "word": "Luckily,",
+  "start": 28.782,
+  "end": 29.262
+ },
+ {
+  "word": "an",
+  "start": 29.302,
+  "end": 29.463
+ },
+ {
+  "word": "Azores",
+  "start": 29.503,
+  "end": 29.876
+ },
+ {
+  "word": "runway",
+  "start": 29.916,
+  "end": 30.29
+ },
+ {
+  "word": "lay",
+  "start": 30.33,
+  "end": 30.544
+ },
+ {
+  "word": "ahead",
+  "start": 30.584,
+  "end": 30.904
+ },
+ {
+  "word": "at",
+  "start": 30.944,
+  "end": 31.104
+ },
+ {
+  "word": "Lajes.",
+  "start": 31.144,
+  "end": 31.518
+ },
+ {
+  "word": "Unluckily,",
+  "start": 31.518,
+  "end": 32.052
+ },
+ {
+  "word": "the",
+  "start": 32.092,
+  "end": 32.286
+ },
+ {
+  "word": "tanks",
+  "start": 32.326,
+  "end": 32.618
+ },
+ {
+  "word": "were",
+  "start": 32.658,
+  "end": 32.901
+ },
+ {
+  "word": "nearly",
+  "start": 32.941,
+  "end": 33.281
+ },
+ {
+  "word": "empty.",
+  "start": 33.321,
+  "end": 33.661
+ },
+ {
+  "word": "The",
+  "start": 33.661,
+  "end": 33.835
+ },
+ {
+  "word": "right",
+  "start": 33.875,
+  "end": 34.136
+ },
+ {
+  "word": "engine",
+  "start": 34.176,
+  "end": 34.48
+ },
+ {
+  "word": "stopped",
+  "start": 34.52,
+  "end": 34.868
+ },
+ {
+  "word": "far",
+  "start": 34.908,
+  "end": 35.082
+ },
+ {
+  "word": "out",
+  "start": 35.122,
+  "end": 35.296
+ },
+ {
+  "word": "at",
+  "start": 35.336,
+  "end": 35.466
+ },
+ {
+  "word": "sea.",
+  "start": 35.506,
+  "end": 35.723
+ },
+ {
+  "word": "Thirteen",
+  "start": 35.723,
+  "end": 36.078
+ },
+ {
+  "word": "minutes",
+  "start": 36.118,
+  "end": 36.433
+ },
+ {
+  "word": "later,",
+  "start": 36.473,
+  "end": 36.749
+ },
+ {
+  "word": "the",
+  "start": 36.789,
+  "end": 36.947
+ },
+ {
+  "word": "left",
+  "start": 36.987,
+  "end": 37.184
+ },
+ {
+  "word": "fell",
+  "start": 37.224,
+  "end": 37.421
+ },
+ {
+  "word": "silent",
+  "start": 37.461,
+  "end": 37.737
+ },
+ {
+  "word": "too.",
+  "start": 37.777,
+  "end": 37.974
+ },
+ {
+  "word": "Captain",
+  "start": 37.974,
+  "end": 38.336
+ },
+ {
+  "word": "Robert",
+  "start": 38.376,
+  "end": 38.692
+ },
+ {
+  "word": "Pich\u00e9",
+  "start": 38.732,
+  "end": 39.004
+ },
+ {
+  "word": "now",
+  "start": 39.044,
+  "end": 39.224
+ },
+ {
+  "word": "flew",
+  "start": 39.264,
+  "end": 39.491
+ },
+ {
+  "word": "a",
+  "start": 39.531,
+  "end": 39.621
+ },
+ {
+  "word": "glider,",
+  "start": 39.661,
+  "end": 40.023
+ },
+ {
+  "word": "sixty-five",
+  "start": 40.063,
+  "end": 40.56
+ },
+ {
+  "word": "nautical",
+  "start": 40.6,
+  "end": 41.007
+ },
+ {
+  "word": "miles",
+  "start": 41.047,
+  "end": 41.318
+ },
+ {
+  "word": "from",
+  "start": 41.358,
+  "end": 41.584
+ },
+ {
+  "word": "land.",
+  "start": 41.624,
+  "end": 41.895
+ },
+ {
+  "word": "Height",
+  "start": 41.895,
+  "end": 42.239
+ },
+ {
+  "word": "was",
+  "start": 42.279,
+  "end": 42.475
+ },
+ {
+  "word": "his",
+  "start": 42.515,
+  "end": 42.711
+ },
+ {
+  "word": "fuel,",
+  "start": 42.751,
+  "end": 43.045
+ },
+ {
+  "word": "like",
+  "start": 43.085,
+  "end": 43.33
+ },
+ {
+  "word": "a",
+  "start": 43.37,
+  "end": 43.468
+ },
+ {
+  "word": "bicycle",
+  "start": 43.508,
+  "end": 43.901
+ },
+ {
+  "word": "coasting",
+  "start": 43.941,
+  "end": 44.382
+ },
+ {
+  "word": "downhill:",
+  "start": 44.422,
+  "end": 44.912
+ },
+ {
+  "word": "spend",
+  "start": 44.952,
+  "end": 45.247
+ },
+ {
+  "word": "altitude,",
+  "start": 45.287,
+  "end": 45.777
+ },
+ {
+  "word": "buy",
+  "start": 45.817,
+  "end": 46.013
+ },
+ {
+  "word": "distance.",
+  "start": 46.053,
+  "end": 46.544
+ },
+ {
+  "word": "A",
+  "start": 46.544,
+  "end": 46.627
+ },
+ {
+  "word": "windmill",
+  "start": 46.667,
+  "end": 47.04
+ },
+ {
+  "word": "dropped",
+  "start": 47.08,
+  "end": 47.413
+ },
+ {
+  "word": "to",
+  "start": 47.453,
+  "end": 47.577
+ },
+ {
+  "word": "power",
+  "start": 47.617,
+  "end": 47.866
+ },
+ {
+  "word": "the",
+  "start": 47.906,
+  "end": 48.072
+ },
+ {
+  "word": "controls,",
+  "start": 48.112,
+  "end": 48.528
+ },
+ {
+  "word": "and",
+  "start": 48.568,
+  "end": 48.734
+ },
+ {
+  "word": "oxygen",
+  "start": 48.774,
+  "end": 49.065
+ },
+ {
+  "word": "masks",
+  "start": 49.105,
+  "end": 49.354
+ },
+ {
+  "word": "fell",
+  "start": 49.394,
+  "end": 49.601
+ },
+ {
+  "word": "in",
+  "start": 49.641,
+  "end": 49.766
+ },
+ {
+  "word": "the",
+  "start": 49.806,
+  "end": 49.972
+ },
+ {
+  "word": "cabin.",
+  "start": 50.012,
+  "end": 50.303
+ },
+ {
+  "word": "Too",
+  "start": 50.303,
+  "end": 50.476
+ },
+ {
+  "word": "high",
+  "start": 50.516,
+  "end": 50.732
+ },
+ {
+  "word": "over",
+  "start": 50.772,
+  "end": 50.989
+ },
+ {
+  "word": "Lajes,",
+  "start": 51.029,
+  "end": 51.331
+ },
+ {
+  "word": "he",
+  "start": 51.371,
+  "end": 51.501
+ },
+ {
+  "word": "circled",
+  "start": 51.541,
+  "end": 51.887
+ },
+ {
+  "word": "once,",
+  "start": 51.927,
+  "end": 52.187
+ },
+ {
+  "word": "then",
+  "start": 52.227,
+  "end": 52.443
+ },
+ {
+  "word": "S-turned",
+  "start": 52.483,
+  "end": 52.873
+ },
+ {
+  "word": "to",
+  "start": 52.913,
+  "end": 53.043
+ },
+ {
+  "word": "shed",
+  "start": 53.083,
+  "end": 53.299
+ },
+ {
+  "word": "height.",
+  "start": 53.339,
+  "end": 53.685
+ },
+ {
+  "word": "They",
+  "start": 53.685,
+  "end": 53.894
+ },
+ {
+  "word": "touched",
+  "start": 53.934,
+  "end": 54.268
+ },
+ {
+  "word": "down",
+  "start": 54.308,
+  "end": 54.517
+ },
+ {
+  "word": "at",
+  "start": 54.557,
+  "end": 54.682
+ },
+ {
+  "word": "two",
+  "start": 54.722,
+  "end": 54.889
+ },
+ {
+  "word": "hundred",
+  "start": 54.929,
+  "end": 55.263
+ },
+ {
+  "word": "knots,",
+  "start": 55.303,
+  "end": 55.595
+ },
+ {
+  "word": "bounced,",
+  "start": 55.635,
+  "end": 56.011
+ },
+ {
+  "word": "and",
+  "start": 56.051,
+  "end": 56.218
+ },
+ {
+  "word": "shredded",
+  "start": 56.258,
+  "end": 56.634
+ },
+ {
+  "word": "locked",
+  "start": 56.674,
+  "end": 56.966
+ },
+ {
+  "word": "tyres",
+  "start": 57.006,
+  "end": 57.256
+ },
+ {
+  "word": "stopping.",
+  "start": 57.296,
+  "end": 57.714
+ },
+ {
+  "word": "All",
+  "start": 57.714,
+  "end": 57.872
+ },
+ {
+  "word": "three",
+  "start": 57.912,
+  "end": 58.15
+ },
+ {
+  "word": "hundred",
+  "start": 58.19,
+  "end": 58.507
+ },
+ {
+  "word": "and",
+  "start": 58.547,
+  "end": 58.706
+ },
+ {
+  "word": "six",
+  "start": 58.746,
+  "end": 58.904
+ },
+ {
+  "word": "survived:",
+  "start": 58.944,
+  "end": 59.341
+ },
+ {
+  "word": "the",
+  "start": 59.381,
+  "end": 59.539
+ },
+ {
+  "word": "longest",
+  "start": 59.579,
+  "end": 59.897
+ },
+ {
+  "word": "glide",
+  "start": 59.937,
+  "end": 60.174
+ },
+ {
+  "word": "ever",
+  "start": 60.214,
+  "end": 60.413
+ },
+ {
+  "word": "by",
+  "start": 60.453,
+  "end": 60.572
+ },
+ {
+  "word": "a",
+  "start": 60.612,
+  "end": 60.691
+ },
+ {
+  "word": "passenger",
+  "start": 60.731,
+  "end": 61.127
+ },
+ {
+  "word": "jet.",
+  "start": 61.167,
+  "end": 61.365
+ },
+ {
+  "word": "Afterwards,",
+  "start": 61.365,
+  "end": 61.883
+ },
+ {
+  "word": "computers",
+  "start": 61.923,
+  "end": 62.354
+ },
+ {
+  "word": "learned",
+  "start": 62.394,
+  "end": 62.738
+ },
+ {
+  "word": "to",
+  "start": 62.778,
+  "end": 62.908
+ },
+ {
+  "word": "warn",
+  "start": 62.948,
+  "end": 63.163
+ },
+ {
+  "word": "when",
+  "start": 63.203,
+  "end": 63.419
+ },
+ {
+  "word": "fuel",
+  "start": 63.459,
+  "end": 63.674
+ },
+ {
+  "word": "vanished",
+  "start": 63.714,
+  "end": 64.102
+ },
+ {
+  "word": "too",
+  "start": 64.142,
+  "end": 64.314
+ },
+ {
+  "word": "fast.",
+  "start": 64.354,
+  "end": 64.613
+ },
+ {
+  "word": "The",
+  "start": 64.613,
+  "end": 64.822
+ },
+ {
+  "word": "Azores",
+  "start": 64.862,
+  "end": 65.228
+ },
+ {
+  "word": "Glider",
+  "start": 65.268,
+  "end": 65.634
+ },
+ {
+  "word": "had",
+  "start": 65.674,
+  "end": 65.883
+ },
+ {
+  "word": "landed",
+  "start": 65.923,
+  "end": 66.288
+ },
+ {
+  "word": "on",
+  "start": 66.328,
+  "end": 66.485
+ },
+ {
+  "word": "empty.",
+  "start": 66.525,
+  "end": 66.891
+ }
+]

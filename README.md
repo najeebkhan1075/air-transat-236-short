@@ -1,0 +1,4 @@
+# Air Transat Flight 236 short
+Queue 4 #20 cartoon 3D short: Air Transat Flight 236 (2001) — Toronto to Lisbon, wrong hydraulic part chafed a fuel line millimetres away, leak of thirteen tonnes an hour, cross-feed fed the leak, both engines flamed out over the Atlantic, Captain Piché glided sixty-five nautical miles to Lajes in the Azores, circled and S-turned to shed height, touched down at two hundred knots shredding locked tyres, all 306 survived, longest passenger glide ever, computers learned to warn when fuel vanishes too fast. The Azores Glider landed on empty.
+Composition AirTransat236Short, 2007 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/air-transat-236-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/air-transat-236-short (no workflow files in repo push).

@@ -1,0 +1,147 @@
+{
+ "full_duration": 66.890875,
+ "sentence_sum_raw": 73.580167,
+ "scale": 0.9090883824713254,
+ "sentences": [
+  {
+   "sentence": "A jet ran out of fuel over the dark Atlantic, glided seventy-five miles, and everyone lived.",
+   "start": 0.0,
+   "end": 4.11,
+   "duration": 4.11,
+   "words": 16
+  },
+  {
+   "sentence": "On the twenty-fourth of August, two thousand and one, Air Transat Flight two-three-six left Toronto for Lisbon with three hundred and six people aboard.",
+   "start": 4.11,
+   "end": 10.697,
+   "duration": 6.588,
+   "words": 24
+  },
+  {
+   "sentence": "Days earlier, a wrong hydraulic part was fitted millimetres from a fuel line.",
+   "start": 10.697,
+   "end": 14.376,
+   "duration": 3.679,
+   "words": 13
+  },
+  {
+   "sentence": "The pipes rubbed for hours, until the fuel line cracked, leaking thirteen tonnes an hour.",
+   "start": 14.376,
+   "end": 18.404,
+   "duration": 4.029,
+   "words": 15
+  },
+  {
+   "sentence": "Strange oil readings came first.",
+   "start": 18.404,
+   "end": 20.332,
+   "duration": 1.928,
+   "words": 5
+  },
+  {
+   "sentence": "Suspecting faulty sensors, the crew watched and waited.",
+   "start": 20.332,
+   "end": 23.472,
+   "duration": 3.14,
+   "words": 8
+  },
+  {
+   "sentence": "Then came a fuel-imbalance warning.",
+   "start": 23.472,
+   "end": 25.454,
+   "duration": 1.982,
+   "words": 5
+  },
+  {
+   "sentence": "From memory, they opened the cross-feed, feeding fuel straight to the leak.",
+   "start": 25.454,
+   "end": 28.782,
+   "duration": 3.328,
+   "words": 12
+  },
+  {
+   "sentence": "Luckily, an Azores runway lay ahead at Lajes.",
+   "start": 28.782,
+   "end": 31.518,
+   "duration": 2.736,
+   "words": 8
+  },
+  {
+   "sentence": "Unluckily, the tanks were nearly empty.",
+   "start": 31.518,
+   "end": 33.661,
+   "duration": 2.143,
+   "words": 6
+  },
+  {
+   "sentence": "The right engine stopped far out at sea.",
+   "start": 33.661,
+   "end": 35.723,
+   "duration": 2.062,
+   "words": 8
+  },
+  {
+   "sentence": "Thirteen minutes later, the left fell silent too.",
+   "start": 35.723,
+   "end": 37.974,
+   "duration": 2.251,
+   "words": 8
+  },
+  {
+   "sentence": "Captain Robert Pich\u00e9 now flew a glider, sixty-five nautical miles from land.",
+   "start": 37.974,
+   "end": 41.895,
+   "duration": 3.921,
+   "words": 12
+  },
+  {
+   "sentence": "Height was his fuel, like a bicycle coasting downhill: spend altitude, buy distance.",
+   "start": 41.895,
+   "end": 46.544,
+   "duration": 4.648,
+   "words": 13
+  },
+  {
+   "sentence": "A windmill dropped to power the controls, and oxygen masks fell in the cabin.",
+   "start": 46.544,
+   "end": 50.303,
+   "duration": 3.759,
+   "words": 14
+  },
+  {
+   "sentence": "Too high over Lajes, he circled once, then S-turned to shed height.",
+   "start": 50.303,
+   "end": 53.685,
+   "duration": 3.382,
+   "words": 12
+  },
+  {
+   "sentence": "They touched down at two hundred knots, bounced, and shredded locked tyres stopping.",
+   "start": 53.685,
+   "end": 57.714,
+   "duration": 4.029,
+   "words": 13
+  },
+  {
+   "sentence": "All three hundred and six survived: the longest glide ever by a passenger jet.",
+   "start": 57.714,
+   "end": 61.365,
+   "duration": 3.652,
+   "words": 14
+  },
+  {
+   "sentence": "Afterwards, computers learned to warn when fuel vanished too fast.",
+   "start": 61.365,
+   "end": 64.613,
+   "duration": 3.248,
+   "words": 10
+  },
+  {
+   "sentence": "The Azores Glider had landed on empty.",
+   "start": 64.613,
+   "end": 66.891,
+   "duration": 2.278,
+   "words": 7
+  }
+ ]
+}
